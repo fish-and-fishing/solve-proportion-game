@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>分式方程分步学习：像 (2−x)÷(4x) = 1÷2 这样的问题</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="brand">
+          <div class="brand__title">分式方程分步学习</div>
+          <div class="brand__subtitle">学会用“同乘分母”把分式方程变成更熟悉的方程</div>
+        </div>
+        <nav class="nav">
+          <a href="#story">真实情景</a>
+          <a href="#example">例题分步</a>
+          <a href="#practice">练习</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="hero__left">
+          <h1>
+            像
+            <span class="math"
+              ><span class="frac"><span class="frac__top">2−x</span><span class="frac__bottom">4·x</span></span> =
+              <span class="frac"><span class="frac__top">1</span><span class="frac__bottom">2</span></span></span
+            >
+            这样的题怎么做？
+          </h1>
+          <p class="lead">
+            关键：先写出“不能取的值”，再把两边同乘分母，去掉分式，然后按一步一步的代数方法解下去，最后别忘了验算。
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#example">开始学例题</a>
+            <a class="btn" href="#practice">直接做练习</a>
+          </div>
+        </div>
+        <div class="hero__right">
+          <div class="card">
+            <div class="card__title">通用步骤（记住这 4 步）</div>
+            <ol class="steps-compact">
+              <li>写限制：分母不为 0</li>
+              <li>同乘分母：去分式</li>
+              <li>化简并解方程</li>
+              <li>代回验算：筛掉不合格的值</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="story" class="section">
+        <h2>真实使用情景：果汁分装的小计划</h2>
+        <div class="grid two">
+          <div class="card">
+            <div class="card__title">情景</div>
+            <p>
+              你有一大瓶 <span class="math">2</span> 升果汁。你先倒出 <span class="math">x</span> 升给老师试喝（正好一杯）。
+              剩下的果汁平均分给 <span class="math">4</span> 个同学，每人分到
+              <span class="math"><span class="frac"><span class="frac__top">2−x</span><span class="frac__bottom">4</span></span></span>
+              升。
+            </p>
+            <p>
+              如果每个同学希望自己那一份“相当于半杯”，用“杯数”来表示就是：
+              每人杯数 =
+              <span class="math"
+                >(<span class="frac"><span class="frac__top">2−x</span><span class="frac__bottom">4</span></span>) ÷ x =
+                <span class="frac"><span class="frac__top">2−x</span><span class="frac__bottom">4·x</span></span></span
+              >，希望它等于
+              <span class="math"><span class="frac"><span class="frac__top">1</span><span class="frac__bottom">2</span></span></span>。
+            </p>
+            <p class="emphasis">
+              所以我们得到方程：
+              <span class="math"
+                ><span class="frac"><span class="frac__top">2−x</span><span class="frac__bottom">4·x</span></span> =
+                <span class="frac"><span class="frac__top">1</span><span class="frac__bottom">2</span></span></span
+              >
+            </p>
+          </div>
+          <div class="card">
+            <div class="card__title">为什么要学这种题？</div>
+            <ul class="bullets">
+              <li>生活里常见“平均分”“每份多少”的问题</li>
+              <li>一旦出现“除以未知数”，就会产生分式方程</li>
+              <li>解出来的结果还能帮你判断计划是否可行</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="example" class="section">
+        <h2>
+          例题分步：解
+          <span class="math"
+            ><span class="frac"><span class="frac__top">2−x</span><span class="frac__bottom">4·x</span></span> =
+            <span class="frac"><span class="frac__top">1</span><span class="frac__bottom">2</span></span></span
+          >
+        </h2>
+
+        <div class="grid two">
+          <div class="card">
+            <div class="card__title">分步推导（点“下一步”）</div>
+            <div class="stepper" id="example-stepper" aria-live="polite"></div>
+            <div class="stepper__actions">
+              <button class="btn btn--primary" id="example-next" type="button">下一步</button>
+              <button class="btn" id="example-reset" type="button">重置</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__title">常见错误提醒</div>
+            <ul class="bullets">
+              <li>漏写限制：这里必须有 <span class="math">x ≠ 0</span></li>
+              <li>同乘分母时漏乘某一项（尤其是别漏掉 <span class="math">x</span>）</li>
+              <li>把 <span class="math">(2−x)</span> 写成 <span class="math">(x−2)</span> 却忘记变号</li>
+              <li>解出来后忘了验算、忘了检查限制</li>
+            </ul>
+            <div class="note">
+              本题会解出
+              <span class="math">x = <span class="frac"><span class="frac__top">2</span><span class="frac__bottom">3</span></span></span
+              >，并且满足限制 <span class="math">x ≠ 0</span>。解释：杯子容量是
+              <span class="math"><span class="frac"><span class="frac__top">2</span><span class="frac__bottom">3</span></span></span>
+              升时，每个同学分到的量正好是半杯。
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="practice" class="section">
+        <h2>练习：生成“类似题”并自己解</h2>
+        <div class="grid two">
+          <div class="card">
+            <div class="card__title">题目生成器</div>
+            <div class="problem" id="practice-problem"></div>
+            <div class="row">
+              <button class="btn btn--primary" id="practice-new" type="button">换一题</button>
+              <button class="btn" id="practice-hint" type="button">提示</button>
+              <button class="btn" id="practice-solution" type="button">看答案</button>
+            </div>
+            <div class="divider"></div>
+            <label class="label" for="practice-answer">你的解（可输入分数如 64÷29，或输入“无解”；多个答案用逗号分隔）</label>
+            <input class="input" id="practice-answer" inputmode="text" autocomplete="off" placeholder="输入 x = ... 或 无解" />
+            <div class="row">
+              <button class="btn btn--primary" id="practice-check" type="button">检查</button>
+              <button class="btn" id="practice-clear" type="button">清空</button>
+            </div>
+            <div class="result" id="practice-result" aria-live="polite"></div>
+          </div>
+
+          <div class="card">
+            <div class="card__title">做题模板（你可以照着写）</div>
+            <div class="template">
+              <div class="template__line">1）限制：分母 ≠ 0</div>
+              <div class="template__line">2）同乘分母（通常是左右分母的最小公倍数）</div>
+              <div class="template__line">3）整理成一元一次方程</div>
+              <div class="template__line">4）解出 x</div>
+              <div class="template__line">5）代回原式验算 + 检查是否违反限制</div>
+            </div>
+            <div class="note" id="practice-hint-box"></div>
+            <div class="note note--solution" id="practice-solution-box"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner"> </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
